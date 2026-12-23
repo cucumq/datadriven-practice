@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/focal_terra_4944), committ
 | [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-11-17 |
 | [Rolling Revenue Average](./practice/spark/rolling-revenue-average) | Spark | Medium | 2026-11-17 |
 | [7-Check Rolling Average](./practice/spark/7-check-rolling-average) | Spark | Medium | 2026-11-17 |
-| [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-11-16 |
+| [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-11-16 |
 | [Against the Current](./practice/python/against-the-current) | Python | Hard | 2026-10-25 |
 | [Above the Title](./practice/python/above-the-title) | Python | Hard | 2026-09-06 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-09-05 |
