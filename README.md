@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/focal_terra_4944), committ
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-11-17 |
-| [Rolling Revenue Average](./practice/spark/rolling-revenue-average) | Spark | Medium | 2026-11-17 |
+| [Steady Money](./practice/spark/steady-money) | Spark | Medium | 2026-11-17 |
 | [Slow to Answer](./practice/spark/slow-to-answer) | Spark | Medium | 2026-11-17 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-11-16 |
 | [Against the Current](./practice/python/against-the-current) | Python | Hard | 2026-10-25 |
